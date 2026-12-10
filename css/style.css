@@ -588,3 +588,11 @@ input, .inputs textarea{
   .titles ul li { float: none !important; display: inline-block; }
   .titles ul li a { font-size: 0.85rem; }
 }
+
+/* phone fixes: form fields fit the screen instead of the hardcoded textarea cols */
+@media (max-width: 768px) {
+  .inputs textarea,
+  .inputs input,
+  .inputs-float input { width: 100% !important; box-sizing: border-box; }
+  .inputs-float { width: 100%; float: none; }
+}
