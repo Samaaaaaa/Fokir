@@ -570,3 +570,13 @@ input, .inputs textarea{
 
 
 
+
+
+/* ---------- phone fixes ---------- */
+@media (max-width: 768px) {
+  .nav { flex-wrap: wrap; justify-content: center; gap: 0.25rem 0.75rem; }
+  .nav a { font-size: 0.85rem; padding: 0.25rem 0.35rem !important; }
+  .container.fixed-top { max-width: 100%; }
+  .headings { top: 180px; }
+  img, iframe { max-width: 100%; }
+}
