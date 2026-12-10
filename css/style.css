@@ -580,3 +580,11 @@ input, .inputs textarea{
   .headings { top: 180px; }
   img, iframe { max-width: 100%; }
 }
+
+@media (max-width: 991px) {
+  .nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; }
+  .titles.ms-auto { margin-left: 0 !important; width: 100%; }
+  .titles ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.25rem 0.6rem; padding-left: 0; margin: 0; }
+  .titles ul li { float: none !important; display: inline-block; }
+  .titles ul li a { font-size: 0.85rem; }
+}
