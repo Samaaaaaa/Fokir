@@ -596,3 +596,8 @@ input, .inputs textarea{
   .inputs-float input { width: 100% !important; box-sizing: border-box; }
   .inputs-float { width: 100%; float: none; }
 }
+
+@media (max-width: 768px) {
+  .hello ul, .name ul { flex-wrap: wrap; justify-content: center; max-width: 100%; }
+  body { overflow-x: hidden; }
+}
